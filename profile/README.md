@@ -4,4 +4,4 @@
 
 项目由 **[ClosedWHU](https://github.com/ClosedWHU)** 维护。请前往 **[ClosedWHU/Luotopia](https://github.com/ClosedWHU/Luotopia)** 查看项目介绍、获取最新版本或反馈问题。本组织仅提供项目指引。
 
-[官网](https://www.whu.sb) · [下载 App](https://www.whu.sb/download/) · [用户文档](https://docs.whu.sb) · [问题反馈](https://github.com/ClosedWHU/Luotopia/issues)
+[官网](https://www.whu.sb) · [下载 App](https://www.whu.sb/download/) · [用户文档](https://www.whu.sb/docs/) · [问题反馈](https://github.com/ClosedWHU/Luotopia/issues)
